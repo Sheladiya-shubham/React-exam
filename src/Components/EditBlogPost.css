@@ -1,0 +1,114 @@
+/* Overall page background */
+.blog-bg {
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  padding: 40px 0 60px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form container */
+.form-wrapper {
+  background: white;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* Form title */
+.form-wrapper h3 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #222;
+  user-select: none;
+}
+
+/* Error message above form */
+.text-danger.text-center {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Bootstrap form group spacing */
+.form-group {
+  margin-bottom: 18px;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  color: #444;
+  user-select: none;
+}
+
+/* Inputs and Textareas */
+.form-control {
+  border-radius: 8px;
+  border: 1.8px solid #ccc;
+  padding: 10px 14px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Textarea specific */
+textarea.form-control {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Error text below inputs */
+.error {
+  color: #dc3545;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Submit button */
+button[type="submit"] {
+  background-color: #007bff;
+  border: none;
+  padding: 12px 26px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 20px auto 0;
+  width: fit-content;
+  min-width: 160px;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: #0056b3;
+  outline: none;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .form-wrapper {
+    padding: 20px 16px;
+  }
+
+  .form-label {
+    font-size: 0.9rem;
+  }
+
+  button[type="submit"] {
+    width: 100%;
+    min-width: unset;
+  }
+}
